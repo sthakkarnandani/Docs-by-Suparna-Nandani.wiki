@@ -19,7 +19,7 @@ In my current role, my work spans four key areas:
 - **Process & Quality** – Establishing style guides, defining documentation KPIs, and tracking usability metrics to drive continuous improvement.  
 - **AI-Assisted Documentation** – Leveraging *Copilot* to speed up workflows by reusing content, automating repetitive tasks, and assisting with research.  
    - Created a custom agent trained with the style guide, CSS, and recurring prompts.  
-   - For me, AI is about **working smarter—not replacing craft**.  
+   - For me, AI is about working smarter—not replacing craft.  
 
 ---
 
@@ -36,4 +36,4 @@ I’ve worked on projects across **Transportation, Utilities, and Education** in
 
 --- 
 
-_All in all, technical writing is more than my profession—it’s where I’ve found **purpose, growth, and a community I’m proud to be part of._  
+_All in all, technical writing is more than my profession—it’s where I’ve found purpose, growth, and a community I’m proud to be part of._  
