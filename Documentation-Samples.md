@@ -1,4 +1,4 @@
-This section showcases examples of my technical writing, created from scratch for demonstration purposes. The samples are grouped by category for easy navigation. Each link will take you to a dedicated page once published.  
+This section showcases examples of my technical writing, created from scratch for demonstration purposes.  
 
 ---
 
