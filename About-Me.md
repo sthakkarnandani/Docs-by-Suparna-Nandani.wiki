@@ -39,5 +39,6 @@ I’ve worked on projects across **Transportation, Utilities, and Education** in
 - [View My Resume](../blob/main/Suparna_Nandani_Resume.pdf)  
 - [Documentation Samples](Documentation-Samples)
 
+---
 
 **_All in all, technical writing is more than my profession—it’s where I’ve found purpose, growth, and a community I’m proud to be part of._**  
