@@ -1,5 +1,3 @@
-# About Me  
-
 Hi there,  
 
 Thank you for your interest in learning about my professional journey.  
