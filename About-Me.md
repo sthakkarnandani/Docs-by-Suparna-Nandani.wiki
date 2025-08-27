@@ -25,8 +25,8 @@ In my current role, my work spans four key areas:
 
 ## Beyond Documentation  
 
-- **ISO 27001:2022 Auditor** – Supporting internal audits and applying compliance-driven precision to core processes and documentation.  
-- **Community Contribution** – Volunteered with *Tech Writer’s Tribe* (Gujarat region), organizing online and offline events that connect practitioners with industry experts on API documentation and evolving trends.  
+- **ISO 27001:2022 Auditor** – Supporting internal audits and ensuring compliance-driven processes and documentation.  
+- **Community Contribution** – Volunteered with *[Tech Writer's Tribe](https://techwriterstribe.com/)* (Gujarat region), organizing online and offline events that connect practitioners with industry experts on API documentation and evolving trends.  
 
 ---
 
