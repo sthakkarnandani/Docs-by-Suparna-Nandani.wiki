@@ -26,8 +26,7 @@ Standards and guidelines that ensure consistency across all product documentatio
 
 ---
 
-## Other Samples
-Additional documents showcasing versatility in technical communication.  
+## Other Samples  
 - [Tutorial (Walkthrough)](Tutorial-Sample) *(Coming soon)*  
 - [Release Notes](Release-Notes-Sample) *(Coming soon)*  
 - [Process Documentation](Process-Doc-Sample) *(Coming soon)*  
