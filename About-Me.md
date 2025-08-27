@@ -36,4 +36,4 @@ I’ve worked on projects across **Transportation, Utilities, and Education** in
 
 --- 
 
-_All in all, technical writing is more than my profession—it’s where I’ve found purpose, growth, and a community I’m proud to be part of._  
+**_All in all, technical writing is more than my profession—it’s where I’ve found purpose, growth, and a community I’m proud to be part of._**  
