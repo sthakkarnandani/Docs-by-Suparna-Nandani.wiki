@@ -4,7 +4,7 @@ Thank you for your interest in learning about my professional journey.
 
 I didn’t begin my career in writing. My first role was as an accounts executive, followed by a few others—until I discovered my true strength: **technical documentation**.  
 
-For the past seven years, I’ve worked as a technical writer—now a **senior technical writer**—creating documentation that makes complex products easier to use and understand.  
+For the past seven years, I’ve worked as a technical writer, now a **senior technical writer**, creating documentation that makes complex products easier to use and understand.  
 
 ---
 
