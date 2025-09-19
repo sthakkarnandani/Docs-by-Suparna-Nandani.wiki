@@ -36,7 +36,7 @@ I’ve worked on projects across **Transportation, Utilities, and Education** in
 
 ## Quick Links
 
-- [View My Resume](../blob/main/Suparna_Nandani_Resume.pdf)  
+- [View My Resume](https://github.com/sthakkarnandani/Docs-by-Suparna-Nandani/raw/main/Suparna%20Nandani%20-%20Resume.pdf)  
 - [Documentation Samples](https://github.com/sthakkarnandani/Docs-by-Suparna-Nandani/wiki/Documentation-Samples)
 
 ---
